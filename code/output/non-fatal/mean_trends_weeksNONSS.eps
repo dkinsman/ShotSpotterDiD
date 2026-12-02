@@ -1,0 +1,1603 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%DocumentNeededResources: font Helvetica
+%%+ font Helvetica-Bold
+%%+ font Helvetica-Oblique
+%%+ font Helvetica-BoldOblique
+%%+ font Symbol
+%%Title: R Graphics Output
+%%Creator: R Software
+%%Pages: (atend)
+%%BoundingBox: 0 0 504 504
+%%EndComments
+%%BeginProlog
+/bp  { gs sRGB gs } def
+% begin .ps.prolog
+/gs  { gsave } bind def
+/gr  { grestore } bind def
+/ep  { showpage gr gr } bind def
+/m   { moveto } bind def
+/l  { rlineto } bind def
+/np  { newpath } bind def
+/cp  { closepath } bind def
+/f   { fill } bind def
+/o   { stroke } bind def
+/c   { newpath 0 360 arc } bind def
+/r   { 4 2 roll moveto 1 copy 3 -1 roll exch 0 exch rlineto 0 rlineto -1 mul 0 exch rlineto closepath } bind def
+/p1  { stroke } bind def
+/p2  { gsave bg fill grestore newpath } bind def
+/p3  { gsave bg fill grestore stroke } bind def
+/p6  { gsave bg eofill grestore newpath } bind def
+/p7  { gsave bg eofill grestore stroke } bind def
+/t   { 5 -2 roll moveto gsave rotate
+       1 index stringwidth pop
+       mul neg 0 rmoveto show grestore } bind def
+/ta  { 4 -2 roll moveto gsave rotate show } bind def
+/tb  { 2 -1 roll 0 rmoveto show } bind def
+/cl  { grestore gsave newpath 3 index 3 index moveto 1 index
+       4 -1 roll lineto  exch 1 index lineto lineto
+       closepath clip newpath } bind def
+/rgb { setrgbcolor } bind def
+/s   { scalefont setfont } bind def
+% end   .ps.prolog
+/sRGB { [ /CIEBasedABC
+          << /DecodeLMN
+               [ { dup 0.03928 le
+                        {12.92321 div}
+                        {0.055 add 1.055 div 2.4 exp }
+                     ifelse
+                 } bind dup dup
+               ]
+             /MatrixLMN [0.412457 0.212673 0.019334
+                         0.357576 0.715152 0.119192
+                         0.180437 0.072175 0.950301]
+             /WhitePoint [0.9505 1.0 1.0890]
+           >>
+         ] setcolorspace } bind def
+/srgb { setcolor } bind def
+%%IncludeResource: font Helvetica
+/Helvetica findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font1 exch definefont pop
+%%IncludeResource: font Helvetica-Bold
+/Helvetica-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font2 exch definefont pop
+%%IncludeResource: font Helvetica-Oblique
+/Helvetica-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font3 exch definefont pop
+%%IncludeResource: font Helvetica-BoldOblique
+/Helvetica-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font4 exch definefont pop
+%%IncludeResource: font Symbol
+/Symbol findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  currentdict
+  end
+/Font5 exch definefont pop
+%%EndProlog
+%%Page: 1 1
+bp
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 1 1 1 srgb } def
+0.00 0.00 504.00 504.00 r p2
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+35.98 31.91 423.91 480.85 cl
+0.9216 0.9216 0.9216 srgb
+0.53 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+35.98 103.33 m
+387.93 0 l
+o
+np
+35.98 205.36 m
+387.93 0 l
+o
+np
+35.98 307.39 m
+387.93 0 l
+o
+np
+35.98 409.43 m
+387.93 0 l
+o
+np
+39.31 31.91 m
+0 448.94 l
+o
+np
+43.25 31.91 m
+0 448.94 l
+o
+np
+47.19 31.91 m
+0 448.94 l
+o
+np
+51.13 31.91 m
+0 448.94 l
+o
+np
+55.08 31.91 m
+0 448.94 l
+o
+np
+59.02 31.91 m
+0 448.94 l
+o
+np
+62.96 31.91 m
+0 448.94 l
+o
+np
+66.90 31.91 m
+0 448.94 l
+o
+np
+70.85 31.91 m
+0 448.94 l
+o
+np
+74.79 31.91 m
+0 448.94 l
+o
+np
+78.73 31.91 m
+0 448.94 l
+o
+np
+82.67 31.91 m
+0 448.94 l
+o
+np
+86.61 31.91 m
+0 448.94 l
+o
+np
+90.56 31.91 m
+0 448.94 l
+o
+np
+94.50 31.91 m
+0 448.94 l
+o
+np
+98.44 31.91 m
+0 448.94 l
+o
+np
+102.38 31.91 m
+0 448.94 l
+o
+np
+106.33 31.91 m
+0 448.94 l
+o
+np
+110.27 31.91 m
+0 448.94 l
+o
+np
+114.21 31.91 m
+0 448.94 l
+o
+np
+118.15 31.91 m
+0 448.94 l
+o
+np
+122.09 31.91 m
+0 448.94 l
+o
+np
+126.04 31.91 m
+0 448.94 l
+o
+np
+129.98 31.91 m
+0 448.94 l
+o
+np
+133.92 31.91 m
+0 448.94 l
+o
+np
+137.86 31.91 m
+0 448.94 l
+o
+np
+141.81 31.91 m
+0 448.94 l
+o
+np
+145.75 31.91 m
+0 448.94 l
+o
+np
+149.69 31.91 m
+0 448.94 l
+o
+np
+153.63 31.91 m
+0 448.94 l
+o
+np
+157.58 31.91 m
+0 448.94 l
+o
+np
+161.52 31.91 m
+0 448.94 l
+o
+np
+165.46 31.91 m
+0 448.94 l
+o
+np
+169.40 31.91 m
+0 448.94 l
+o
+np
+173.34 31.91 m
+0 448.94 l
+o
+np
+177.29 31.91 m
+0 448.94 l
+o
+np
+181.23 31.91 m
+0 448.94 l
+o
+np
+185.17 31.91 m
+0 448.94 l
+o
+np
+189.11 31.91 m
+0 448.94 l
+o
+np
+193.06 31.91 m
+0 448.94 l
+o
+np
+197.00 31.91 m
+0 448.94 l
+o
+np
+200.94 31.91 m
+0 448.94 l
+o
+np
+204.88 31.91 m
+0 448.94 l
+o
+np
+208.82 31.91 m
+0 448.94 l
+o
+np
+212.77 31.91 m
+0 448.94 l
+o
+np
+216.71 31.91 m
+0 448.94 l
+o
+np
+220.65 31.91 m
+0 448.94 l
+o
+np
+224.59 31.91 m
+0 448.94 l
+o
+np
+228.54 31.91 m
+0 448.94 l
+o
+np
+232.48 31.91 m
+0 448.94 l
+o
+np
+236.42 31.91 m
+0 448.94 l
+o
+np
+240.36 31.91 m
+0 448.94 l
+o
+np
+244.31 31.91 m
+0 448.94 l
+o
+np
+248.25 31.91 m
+0 448.94 l
+o
+np
+252.19 31.91 m
+0 448.94 l
+o
+np
+256.13 31.91 m
+0 448.94 l
+o
+np
+260.07 31.91 m
+0 448.94 l
+o
+np
+264.02 31.91 m
+0 448.94 l
+o
+np
+267.96 31.91 m
+0 448.94 l
+o
+np
+271.90 31.91 m
+0 448.94 l
+o
+np
+275.84 31.91 m
+0 448.94 l
+o
+np
+279.79 31.91 m
+0 448.94 l
+o
+np
+283.73 31.91 m
+0 448.94 l
+o
+np
+287.67 31.91 m
+0 448.94 l
+o
+np
+291.61 31.91 m
+0 448.94 l
+o
+np
+295.55 31.91 m
+0 448.94 l
+o
+np
+299.50 31.91 m
+0 448.94 l
+o
+np
+303.44 31.91 m
+0 448.94 l
+o
+np
+307.38 31.91 m
+0 448.94 l
+o
+np
+311.32 31.91 m
+0 448.94 l
+o
+np
+315.27 31.91 m
+0 448.94 l
+o
+np
+319.21 31.91 m
+0 448.94 l
+o
+np
+323.15 31.91 m
+0 448.94 l
+o
+np
+327.09 31.91 m
+0 448.94 l
+o
+np
+331.04 31.91 m
+0 448.94 l
+o
+np
+334.98 31.91 m
+0 448.94 l
+o
+np
+338.92 31.91 m
+0 448.94 l
+o
+np
+342.86 31.91 m
+0 448.94 l
+o
+np
+346.80 31.91 m
+0 448.94 l
+o
+np
+350.75 31.91 m
+0 448.94 l
+o
+np
+354.69 31.91 m
+0 448.94 l
+o
+np
+358.63 31.91 m
+0 448.94 l
+o
+np
+362.57 31.91 m
+0 448.94 l
+o
+np
+366.52 31.91 m
+0 448.94 l
+o
+np
+370.46 31.91 m
+0 448.94 l
+o
+np
+374.40 31.91 m
+0 448.94 l
+o
+np
+378.34 31.91 m
+0 448.94 l
+o
+np
+382.28 31.91 m
+0 448.94 l
+o
+np
+386.23 31.91 m
+0 448.94 l
+o
+np
+390.17 31.91 m
+0 448.94 l
+o
+np
+394.11 31.91 m
+0 448.94 l
+o
+np
+398.05 31.91 m
+0 448.94 l
+o
+np
+402.00 31.91 m
+0 448.94 l
+o
+np
+405.94 31.91 m
+0 448.94 l
+o
+np
+409.88 31.91 m
+0 448.94 l
+o
+np
+413.82 31.91 m
+0 448.94 l
+o
+np
+417.76 31.91 m
+0 448.94 l
+o
+np
+421.71 31.91 m
+0 448.94 l
+o
+1.07 setlinewidth
+[] 0 setdash
+np
+35.98 52.32 m
+387.93 0 l
+o
+np
+35.98 154.35 m
+387.93 0 l
+o
+np
+35.98 256.38 m
+387.93 0 l
+o
+np
+35.98 358.41 m
+387.93 0 l
+o
+np
+35.98 460.44 m
+387.93 0 l
+o
+np
+138.43 31.91 m
+0 448.94 l
+o
+np
+241.49 31.91 m
+0 448.94 l
+o
+np
+343.99 31.91 m
+0 448.94 l
+o
+/bg { 0.9725 0.4627 0.4275 srgb } def
+0.9725 0.4627 0.4275 srgb
+0.71 setlinewidth
+[] 0 setdash
+1 setlinecap
+54.51 116.09 1.95 c p3
+58.46 52.32 1.95 c p3
+62.40 116.09 1.95 c p3
+66.34 52.32 1.95 c p3
+70.28 147.97 1.95 c p3
+74.22 116.09 1.95 c p3
+78.17 116.09 1.95 c p3
+82.11 84.20 1.95 c p3
+86.05 147.97 1.95 c p3
+89.99 84.20 1.95 c p3
+93.94 116.09 1.95 c p3
+97.88 147.97 1.95 c p3
+101.82 84.20 1.95 c p3
+105.76 116.09 1.95 c p3
+109.70 147.97 1.95 c p3
+113.65 116.09 1.95 c p3
+117.59 84.20 1.95 c p3
+121.53 147.97 1.95 c p3
+125.47 147.97 1.95 c p3
+129.42 147.97 1.95 c p3
+133.36 179.86 1.95 c p3
+137.30 116.09 1.95 c p3
+141.24 179.86 1.95 c p3
+145.19 52.32 1.95 c p3
+149.13 179.86 1.95 c p3
+153.07 116.09 1.95 c p3
+157.01 147.97 1.95 c p3
+160.95 179.86 1.95 c p3
+164.90 84.20 1.95 c p3
+168.84 84.20 1.95 c p3
+172.78 116.09 1.95 c p3
+176.72 179.86 1.95 c p3
+180.67 147.97 1.95 c p3
+184.61 179.86 1.95 c p3
+188.55 84.20 1.95 c p3
+192.49 211.74 1.95 c p3
+196.43 116.09 1.95 c p3
+200.38 116.09 1.95 c p3
+204.32 147.97 1.95 c p3
+208.26 52.32 1.95 c p3
+212.20 211.74 1.95 c p3
+216.15 211.74 1.95 c p3
+220.09 116.09 1.95 c p3
+224.03 84.20 1.95 c p3
+227.97 52.32 1.95 c p3
+231.92 84.20 1.95 c p3
+235.86 84.20 1.95 c p3
+239.80 116.09 1.95 c p3
+243.74 147.97 1.95 c p3
+247.68 84.20 1.95 c p3
+251.63 116.09 1.95 c p3
+259.51 116.09 1.95 c p3
+259.51 84.20 1.95 c p3
+263.45 116.09 1.95 c p3
+267.40 116.09 1.95 c p3
+271.34 52.32 1.95 c p3
+275.28 84.20 1.95 c p3
+279.22 116.09 1.95 c p3
+283.16 116.09 1.95 c p3
+287.11 147.97 1.95 c p3
+291.05 84.20 1.95 c p3
+294.99 116.09 1.95 c p3
+298.93 147.97 1.95 c p3
+302.88 52.32 1.95 c p3
+306.82 116.09 1.95 c p3
+314.70 116.09 1.95 c p3
+318.65 84.20 1.95 c p3
+322.59 116.09 1.95 c p3
+326.53 116.09 1.95 c p3
+330.47 116.09 1.95 c p3
+334.41 116.09 1.95 c p3
+338.36 84.20 1.95 c p3
+342.30 116.09 1.95 c p3
+346.24 52.32 1.95 c p3
+350.18 275.51 1.95 c p3
+354.13 211.74 1.95 c p3
+358.07 84.20 1.95 c p3
+362.01 84.20 1.95 c p3
+365.95 84.20 1.95 c p3
+369.89 147.97 1.95 c p3
+373.84 147.97 1.95 c p3
+377.78 116.09 1.95 c p3
+385.66 116.09 1.95 c p3
+389.61 116.09 1.95 c p3
+393.55 179.86 1.95 c p3
+397.49 52.32 1.95 c p3
+401.43 147.97 1.95 c p3
+405.37 211.74 1.95 c p3
+/bg { 0 0.7490 0.7686 srgb } def
+0 0.7490 0.7686 srgb
+54.51 52.32 1.95 c p3
+58.46 179.86 1.95 c p3
+62.40 116.09 1.95 c p3
+66.34 179.86 1.95 c p3
+70.28 52.32 1.95 c p3
+74.22 116.09 1.95 c p3
+78.17 243.63 1.95 c p3
+82.11 52.32 1.95 c p3
+86.05 179.86 1.95 c p3
+89.99 243.63 1.95 c p3
+93.94 116.09 1.95 c p3
+97.88 52.32 1.95 c p3
+101.82 116.09 1.95 c p3
+105.76 116.09 1.95 c p3
+109.70 116.09 1.95 c p3
+113.65 52.32 1.95 c p3
+117.59 116.09 1.95 c p3
+121.53 243.63 1.95 c p3
+125.47 116.09 1.95 c p3
+129.42 116.09 1.95 c p3
+133.36 116.09 1.95 c p3
+137.30 371.16 1.95 c p3
+141.24 116.09 1.95 c p3
+145.19 307.39 1.95 c p3
+149.13 116.09 1.95 c p3
+153.07 179.86 1.95 c p3
+157.01 116.09 1.95 c p3
+160.95 243.63 1.95 c p3
+164.90 243.63 1.95 c p3
+168.84 179.86 1.95 c p3
+172.78 52.32 1.95 c p3
+176.72 243.63 1.95 c p3
+180.67 116.09 1.95 c p3
+184.61 179.86 1.95 c p3
+188.55 52.32 1.95 c p3
+192.49 52.32 1.95 c p3
+196.43 243.63 1.95 c p3
+200.38 179.86 1.95 c p3
+204.32 179.86 1.95 c p3
+208.26 116.09 1.95 c p3
+212.20 179.86 1.95 c p3
+216.15 371.16 1.95 c p3
+220.09 116.09 1.95 c p3
+224.03 116.09 1.95 c p3
+227.97 116.09 1.95 c p3
+231.92 371.16 1.95 c p3
+235.86 243.63 1.95 c p3
+239.80 243.63 1.95 c p3
+243.74 116.09 1.95 c p3
+247.68 116.09 1.95 c p3
+251.63 116.09 1.95 c p3
+259.51 243.63 1.95 c p3
+259.51 243.63 1.95 c p3
+263.45 116.09 1.95 c p3
+267.40 52.32 1.95 c p3
+271.34 179.86 1.95 c p3
+275.28 116.09 1.95 c p3
+279.22 116.09 1.95 c p3
+283.16 179.86 1.95 c p3
+287.11 52.32 1.95 c p3
+291.05 52.32 1.95 c p3
+294.99 116.09 1.95 c p3
+298.93 52.32 1.95 c p3
+302.88 116.09 1.95 c p3
+306.82 116.09 1.95 c p3
+314.70 116.09 1.95 c p3
+318.65 179.86 1.95 c p3
+322.59 52.32 1.95 c p3
+326.53 52.32 1.95 c p3
+330.47 179.86 1.95 c p3
+334.41 307.39 1.95 c p3
+338.36 307.39 1.95 c p3
+342.30 179.86 1.95 c p3
+346.24 179.86 1.95 c p3
+350.18 116.09 1.95 c p3
+354.13 116.09 1.95 c p3
+358.07 116.09 1.95 c p3
+362.01 179.86 1.95 c p3
+365.95 52.32 1.95 c p3
+369.89 116.09 1.95 c p3
+373.84 52.32 1.95 c p3
+377.78 179.86 1.95 c p3
+385.66 179.86 1.95 c p3
+389.61 116.09 1.95 c p3
+393.55 243.63 1.95 c p3
+397.49 179.86 1.95 c p3
+401.43 243.63 1.95 c p3
+405.37 179.86 1.95 c p3
+0.9725 0.4627 0.4275 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+np
+54.51 116.09 m
+3.95 -63.77 l
+3.94 63.77 l
+3.94 -63.77 l
+3.94 95.65 l
+3.94 -31.88 l
+3.95 0 l
+3.94 -31.89 l
+3.94 63.77 l
+3.94 -63.77 l
+3.95 31.89 l
+3.94 31.88 l
+3.94 -63.77 l
+3.94 31.89 l
+3.94 31.88 l
+3.95 -31.88 l
+3.94 -31.89 l
+3.94 63.77 l
+3.94 0 l
+3.95 0 l
+3.94 31.89 l
+3.94 -63.77 l
+3.94 63.77 l
+3.95 -127.54 l
+3.94 127.54 l
+3.94 -63.77 l
+3.94 31.88 l
+3.94 31.89 l
+3.95 -95.66 l
+3.94 0 l
+3.94 31.89 l
+3.94 63.77 l
+3.95 -31.89 l
+3.94 31.89 l
+3.94 -95.66 l
+3.94 127.54 l
+3.94 -95.65 l
+3.95 0 l
+3.94 31.88 l
+3.94 -95.65 l
+3.94 159.42 l
+3.95 0 l
+3.94 -95.65 l
+3.94 -31.89 l
+3.94 -31.88 l
+3.95 31.88 l
+3.94 0 l
+3.94 31.89 l
+3.94 31.88 l
+3.94 -63.77 l
+3.95 31.89 l
+7.88 0 l
+0 -31.89 l
+3.94 31.89 l
+3.95 0 l
+3.94 -63.77 l
+3.94 31.88 l
+3.94 31.89 l
+3.94 0 l
+3.95 31.88 l
+3.94 -63.77 l
+3.94 31.89 l
+3.94 31.88 l
+3.95 -95.65 l
+3.94 63.77 l
+7.88 0 l
+3.95 -31.89 l
+3.94 31.89 l
+3.94 0 l
+3.94 0 l
+3.94 0 l
+3.95 -31.89 l
+3.94 31.89 l
+3.94 -63.77 l
+3.94 223.19 l
+3.95 -63.77 l
+3.94 -127.54 l
+3.94 0 l
+3.94 0 l
+3.94 63.77 l
+3.95 0 l
+3.94 -31.88 l
+7.88 0 l
+3.95 0 l
+3.94 63.77 l
+3.94 -127.54 l
+3.94 95.65 l
+3.94 63.77 l
+o
+0 0.7490 0.7686 srgb
+np
+54.51 52.32 m
+3.95 127.54 l
+3.94 -63.77 l
+3.94 63.77 l
+3.94 -127.54 l
+3.94 63.77 l
+3.95 127.54 l
+3.94 -191.31 l
+3.94 127.54 l
+3.94 63.77 l
+3.95 -127.54 l
+3.94 -63.77 l
+3.94 63.77 l
+3.94 0 l
+3.94 0 l
+3.95 -63.77 l
+3.94 63.77 l
+3.94 127.54 l
+3.94 -127.54 l
+3.95 0 l
+3.94 0 l
+3.94 255.07 l
+3.94 -255.07 l
+3.95 191.30 l
+3.94 -191.30 l
+3.94 63.77 l
+3.94 -63.77 l
+3.94 127.54 l
+3.95 0 l
+3.94 -63.77 l
+3.94 -127.54 l
+3.94 191.31 l
+3.95 -127.54 l
+3.94 63.77 l
+3.94 -127.54 l
+3.94 0 l
+3.94 191.31 l
+3.95 -63.77 l
+3.94 0 l
+3.94 -63.77 l
+3.94 63.77 l
+3.95 191.30 l
+3.94 -255.07 l
+3.94 0 l
+3.94 0 l
+3.95 255.07 l
+3.94 -127.53 l
+3.94 0 l
+3.94 -127.54 l
+3.94 0 l
+3.95 0 l
+7.88 127.54 l
+0 0 l
+3.94 -127.54 l
+3.95 -63.77 l
+3.94 127.54 l
+3.94 -63.77 l
+3.94 0 l
+3.94 63.77 l
+3.95 -127.54 l
+3.94 0 l
+3.94 63.77 l
+3.94 -63.77 l
+3.95 63.77 l
+3.94 0 l
+7.88 0 l
+3.95 63.77 l
+3.94 -127.54 l
+3.94 0 l
+3.94 127.54 l
+3.94 127.53 l
+3.95 0 l
+3.94 -127.53 l
+3.94 0 l
+3.94 -63.77 l
+3.95 0 l
+3.94 0 l
+3.94 63.77 l
+3.94 -127.54 l
+3.94 63.77 l
+3.95 -63.77 l
+3.94 127.54 l
+7.88 0 l
+3.95 -63.77 l
+3.94 127.54 l
+3.94 -63.77 l
+3.94 63.77 l
+3.94 -63.77 l
+o
+0 0 0 srgb
+2.13 setlinewidth
+[ 8.54 8.54] 0 setdash
+np
+95.06 31.91 m
+0 448.94 l
+o
+/Font1 findfont 11 s
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+79.86 374.89 (T) 90 ta
+-1.320 (reated W) tb
+-0.330 (eek) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0.3020 0.3020 0.3020 srgb
+31.05 49.09 (0.0) 1 0 t
+31.05 151.12 (0.2) 1 0 t
+31.05 253.15 (0.4) 1 0 t
+31.05 355.18 (0.6) 1 0 t
+31.05 457.21 (0.8) 1 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0.3020 0.3020 0.3020 srgb
+119.91 20.52 (J) 0 ta
+-0.180 (un 2021) tb gr
+241.49 20.52 (Dec 2021) .5 0 t
+325.48 20.52 (J) 0 ta
+-0.180 (un 2022) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+215.89 7.90 (W) 0 ta
+-0.330 (eek) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+13.38 256.38 (Mean Gunshot related 911 calls) .5 90 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+440.35 272.45 (Groups) 0 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9725 0.4627 0.4275 srgb } def
+0.9725 0.4627 0.4275 srgb
+0.71 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+448.99 257.12 1.95 c p3
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+np
+442.08 257.12 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0 0.7490 0.7686 srgb } def
+0 0.7490 0.7686 srgb
+0.71 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+448.99 239.84 1.95 c p3
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+np
+442.08 239.84 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+463.11 253.89 (Control) 0 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+463.11 236.61 (T) 0 ta
+-1.080 (reated) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 13 s
+0 0 0 srgb
+35.98 489.19 (T) 0 ta
+-1.560 (rends f) tb
+-0.390 (or T) tb
+-1.560 (reated and Control Groups) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+ep
+%%Trailer
+%%Pages: 1
+%%EOF
