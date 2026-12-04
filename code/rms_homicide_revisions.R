@@ -82,6 +82,9 @@ mod_twfe <- feols(
 
 tab <- mod_twfe$coeftable
 summary(mod_twfe)
+iplot(mod_twfe,
+      xlab = 'Time to treatment (Months)',
+      main = 'TWFE Estimates of Homicide Arrests')
 # print(xtable(tab, digits = 3))
 
 #================================================
@@ -167,16 +170,16 @@ pois_est <- fepois(
 etable(pois_est)
 iplot(pois_est, 
       xlab = 'Time to treatment (Months)',
-      main = 'PPML Estimates of Gunshot Related 911 calls')
+      main = 'PPML Estimates of Homicide Arrests')
 
-dfw_count[, "time"] <- ifelse(dfw_count[, "month"] >= wtreat,
+dfw_count[, "time"] <- ifelse(dfw_count[, "month"] >= mtreat,
   1, 0
 )
 dfw_count[, "did"] <- dfw_count$time * dfw_count$treat
 
 model_did <- fepois(
   n ~ did + 
-  # percent_black_alone + weighted_income + 
+   # percent_black_alone + weighted_income + 
   num_house_SNAP +
     weighted_social_vulnerability + red_ratio |
     time + treat,
@@ -185,3 +188,4 @@ model_did <- fepois(
   data = dfw_count
 )
 summary(model_did)
+

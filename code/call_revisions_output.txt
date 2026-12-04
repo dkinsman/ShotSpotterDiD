@@ -1,1 +1,762 @@
 [1] "Wed Dec  2 00:00:00 2026"
+[1] 4682
+[1] 9065
+                                        ssc_est         feols_est
+Dependent Var.:                               n                 n
+                                                                 
+treat x time_to_treat = -160    0.0124 (0.8892)   0.0124 (0.9288)
+treat x time_to_treat = -159   -0.6940 (0.3992)  -0.6940 (0.4170)
+treat x time_to_treat = -158    0.6320 (0.8156)   0.6320 (0.8519)
+treat x time_to_treat = -157   1.330** (0.2676)  1.330** (0.2796)
+treat x time_to_treat = -156      1.581 (1.031)     1.581 (1.077)
+treat x time_to_treat = -155    1.643. (0.7753)   1.643. (0.8099)
+treat x time_to_treat = -154    0.9987 (0.5592)   0.9987 (0.5841)
+treat x time_to_treat = -153    0.2809 (0.5295)   0.2809 (0.5531)
+treat x time_to_treat = -152    0.8589 (0.9559)   0.8589 (0.9985)
+treat x time_to_treat = -151    0.2881 (0.3941)   0.2881 (0.4117)
+treat x time_to_treat = -150    1.932. (0.9098)   1.932. (0.9504)
+treat x time_to_treat = -149     0.7513 (1.227)    0.7513 (1.282)
+treat x time_to_treat = -148    1.048* (0.2886)   1.048* (0.3015)
+treat x time_to_treat = -147      1.890 (1.253)     1.890 (1.308)
+treat x time_to_treat = -146      1.518 (1.579)     1.518 (1.650)
+treat x time_to_treat = -145   -0.0723 (0.7567)  -0.0723 (0.7905)
+treat x time_to_treat = -144      2.359 (1.217)     2.359 (1.271)
+treat x time_to_treat = -143  0.8455** (0.1708) 0.8455** (0.1784)
+treat x time_to_treat = -142    1.333* (0.3851)   1.333* (0.4022)
+treat x time_to_treat = -141    0.3981 (0.8501)   0.3981 (0.8880)
+treat x time_to_treat = -140   -0.7573 (0.7852)  -0.7573 (0.8203)
+treat x time_to_treat = -139    0.3391 (0.5428)   0.3391 (0.5670)
+treat x time_to_treat = -138    0.9912 (0.9693)    0.9912 (1.012)
+treat x time_to_treat = -137   -0.6318 (0.5086)  -0.6318 (0.5313)
+treat x time_to_treat = -136    0.8949 (0.9695)    0.8949 (1.013)
+treat x time_to_treat = -135     0.8144 (1.195)    0.8144 (1.248)
+treat x time_to_treat = -134    0.1200 (0.0768)   0.1200 (0.0802)
+treat x time_to_treat = -127   -0.0490 (0.2836)  -0.0490 (0.2962)
+treat x time_to_treat = -126   1.119** (0.1750)  1.119** (0.1828)
+treat x time_to_treat = -125    0.4593 (0.4039)   0.4593 (0.4219)
+treat x time_to_treat = -124      1.390 (1.746)     1.390 (1.824)
+treat x time_to_treat = -123      1.080 (1.030)     1.080 (1.076)
+treat x time_to_treat = -122    0.9549 (0.6417)   0.9549 (0.6703)
+treat x time_to_treat = -121    0.1662 (0.6355)   0.1662 (0.6638)
+treat x time_to_treat = -120      3.116 (1.970)     3.116 (2.058)
+treat x time_to_treat = -119   -0.1344 (0.6971)  -0.1344 (0.7282)
+treat x time_to_treat = -118    0.2552 (0.7922)   0.2552 (0.8276)
+treat x time_to_treat = -117   0.7200. (0.2908)  0.7200. (0.3037)
+treat x time_to_treat = -116    0.6377 (0.9846)    0.6377 (1.029)
+treat x time_to_treat = -115   -0.0776 (0.5605)  -0.0776 (0.5855)
+treat x time_to_treat = -114     0.9945 (1.509)    0.9945 (1.577)
+treat x time_to_treat = -113    1.374. (0.5922)   1.374. (0.6186)
+treat x time_to_treat = -112   0.7829. (0.3592)  0.7829. (0.3753)
+treat x time_to_treat = -111   -0.2714 (0.4996)  -0.2714 (0.5219)
+treat x time_to_treat = -110  -0.9117* (0.3202) -0.9117* (0.3345)
+treat x time_to_treat = -109    0.5801 (0.5938)   0.5801 (0.6203)
+treat x time_to_treat = -108     0.8628 (1.137)    0.8628 (1.187)
+treat x time_to_treat = -107    0.6854 (0.4499)   0.6854 (0.4699)
+treat x time_to_treat = -106   -0.4107 (0.2290)  -0.4107 (0.2392)
+treat x time_to_treat = -105  -0.7340. (0.3099) -0.7340. (0.3237)
+treat x time_to_treat = -104    0.1589 (0.7541)   0.1589 (0.7877)
+treat x time_to_treat = -103    0.5857 (0.6109)   0.5857 (0.6381)
+treat x time_to_treat = -102     1.291 (0.8858)    1.291 (0.9253)
+treat x time_to_treat = -101      1.951 (1.234)     1.951 (1.289)
+treat x time_to_treat = -100    0.5833 (0.9770)    0.5833 (1.021)
+treat x time_to_treat = -99       3.025 (1.637)     3.025 (1.710)
+treat x time_to_treat = -98     0.0677 (0.5947)   0.0677 (0.6212)
+treat x time_to_treat = -97    -0.0544 (0.4226)  -0.0544 (0.4415)
+treat x time_to_treat = -96    0.8820* (0.2571)  0.8820* (0.2686)
+treat x time_to_treat = -95    -0.3119 (0.5812)  -0.3119 (0.6071)
+treat x time_to_treat = -94     1.493* (0.3977)   1.493* (0.4154)
+treat x time_to_treat = -93    -0.5014 (0.5155)  -0.5014 (0.5385)
+treat x time_to_treat = -92     1.633. (0.7344)   1.633. (0.7672)
+treat x time_to_treat = -91       1.948 (1.332)     1.948 (1.391)
+treat x time_to_treat = -90       3.550 (1.863)     3.550 (1.947)
+treat x time_to_treat = -89     0.1578 (0.8661)   0.1578 (0.9047)
+treat x time_to_treat = -88     0.0665 (0.4367)   0.0665 (0.4562)
+treat x time_to_treat = -87      1.008 (0.5532)    1.008 (0.5778)
+treat x time_to_treat = -86     0.5340 (0.7424)   0.5340 (0.7755)
+treat x time_to_treat = -85    -0.3375 (0.8948)  -0.3375 (0.9347)
+treat x time_to_treat = -84     0.4479 (0.2936)   0.4479 (0.3067)
+treat x time_to_treat = -83     1.601. (0.7198)   1.601. (0.7519)
+treat x time_to_treat = -82     0.6312 (0.9243)   0.6312 (0.9655)
+treat x time_to_treat = -69    -0.2451 (0.1483)  -0.2451 (0.1549)
+treat x time_to_treat = -68       1.779 (1.764)     1.779 (1.843)
+treat x time_to_treat = -67   -0.4911. (0.2009) -0.4911. (0.2099)
+treat x time_to_treat = -66    -0.5938 (0.7766)  -0.5938 (0.8112)
+treat x time_to_treat = -65     0.0971 (0.7293)   0.0971 (0.7619)
+treat x time_to_treat = -64     1.545. (0.6396)   1.545. (0.6681)
+treat x time_to_treat = -63     0.0832 (0.1719)   0.0832 (0.1796)
+treat x time_to_treat = -62       1.386 (1.191)     1.386 (1.244)
+treat x time_to_treat = -61       1.758 (1.023)     1.758 (1.069)
+treat x time_to_treat = -60    -0.4507 (0.4412)  -0.4507 (0.4608)
+treat x time_to_treat = -59     0.0198 (0.3603)   0.0198 (0.3763)
+treat x time_to_treat = -58     1.057* (0.3516)   1.057* (0.3673)
+treat x time_to_treat = -57    0.9512. (0.4137)  0.9512. (0.4322)
+treat x time_to_treat = -56     0.2378 (0.2286)   0.2378 (0.2388)
+treat x time_to_treat = -55       1.658 (1.638)     1.658 (1.711)
+treat x time_to_treat = -54     0.3251 (0.2848)   0.3251 (0.2975)
+treat x time_to_treat = -53      0.0435 (1.211)    0.0435 (1.265)
+treat x time_to_treat = -52    0.8665. (0.3615)  0.8665. (0.3776)
+treat x time_to_treat = -51     0.5279 (0.7437)   0.5279 (0.7769)
+treat x time_to_treat = -50    -0.3407 (0.8952)  -0.3407 (0.9351)
+treat x time_to_treat = -49       2.706 (2.056)     2.706 (2.147)
+treat x time_to_treat = -48     1.969. (0.8624)   1.969. (0.9009)
+treat x time_to_treat = -47     0.8104 (0.5903)   0.8104 (0.6166)
+treat x time_to_treat = -46     1.372* (0.4985)   1.372* (0.5207)
+treat x time_to_treat = -45      0.9557 (1.492)    0.9557 (1.559)
+treat x time_to_treat = -44     1.840* (0.5701)   1.840* (0.5955)
+treat x time_to_treat = -43       1.622 (1.695)     1.622 (1.770)
+treat x time_to_treat = -42       1.843 (1.449)     1.843 (1.514)
+treat x time_to_treat = -41       2.573 (1.286)     2.573 (1.344)
+treat x time_to_treat = -40      0.8557 (2.364)    0.8557 (2.469)
+treat x time_to_treat = -39      0.2440 (1.123)    0.2440 (1.173)
+treat x time_to_treat = -38       1.598 (1.540)     1.598 (1.608)
+treat x time_to_treat = -37     1.862. (0.8002)   1.862. (0.8358)
+treat x time_to_treat = -36    0.7218. (0.3300)  0.7218. (0.3447)
+treat x time_to_treat = -35     2.473* (0.6642)   2.473* (0.6938)
+treat x time_to_treat = -34     0.5869 (0.3447)   0.5869 (0.3601)
+treat x time_to_treat = -33       1.241 (1.048)     1.241 (1.095)
+treat x time_to_treat = -32     2.025* (0.7202)   2.025* (0.7523)
+treat x time_to_treat = -31     0.2354 (0.5847)   0.2354 (0.6108)
+treat x time_to_treat = -30    2.330** (0.5209)  2.330** (0.5441)
+treat x time_to_treat = -29    -0.7101 (0.5387)  -0.7101 (0.5628)
+treat x time_to_treat = -28      0.5533 (1.221)    0.5533 (1.275)
+treat x time_to_treat = -19    -0.2538 (0.1561)  -0.2538 (0.1631)
+treat x time_to_treat = -18     0.0865 (0.4342)   0.0865 (0.4535)
+treat x time_to_treat = -17     0.9095 (0.7063)   0.9095 (0.7378)
+treat x time_to_treat = -16     1.307* (0.4485)   1.307* (0.4685)
+treat x time_to_treat = -15    1.887** (0.4024)  1.887** (0.4203)
+treat x time_to_treat = -14     0.1956 (0.5961)   0.1956 (0.6226)
+treat x time_to_treat = -13       1.038 (1.235)     1.038 (1.290)
+treat x time_to_treat = -12     0.7385 (0.4266)   0.7385 (0.4456)
+treat x time_to_treat = -11     0.9059 (0.5680)   0.9059 (0.5933)
+treat x time_to_treat = -10     0.4189 (0.7976)   0.4189 (0.8332)
+treat x time_to_treat = -9       0.7895 (1.159)    0.7895 (1.211)
+treat x time_to_treat = -8        2.247 (1.886)     2.247 (1.970)
+treat x time_to_treat = -7      -0.2050 (1.179)   -0.2050 (1.232)
+treat x time_to_treat = -6     -0.1955 (0.3487)  -0.1955 (0.3642)
+treat x time_to_treat = -5     0.9842* (0.2496)  0.9842* (0.2607)
+treat x time_to_treat = -4      1.449. (0.6733)   1.449. (0.7033)
+treat x time_to_treat = -3     -0.0014 (0.2846)  -0.0014 (0.2973)
+treat x time_to_treat = -2       1.016 (0.6798)    1.016 (0.7102)
+treat x time_to_treat = 0         1.913 (1.366)     1.913 (1.427)
+treat x time_to_treat = 1       0.7374 (0.4891)   0.7374 (0.5109)
+treat x time_to_treat = 2      -0.5133 (0.3918)  -0.5133 (0.4092)
+treat x time_to_treat = 3        1.223 (0.9071)    1.223 (0.9475)
+treat x time_to_treat = 4         1.368 (1.583)     1.368 (1.654)
+treat x time_to_treat = 5      -0.2401 (0.4765)  -0.2401 (0.4978)
+treat x time_to_treat = 6       0.2477 (0.8058)   0.2477 (0.8418)
+treat x time_to_treat = 7      -0.6705 (0.7853)  -0.6705 (0.8203)
+treat x time_to_treat = 8      -1.138* (0.3151)  -1.138* (0.3292)
+treat x time_to_treat = 9     -0.9298. (0.3904) -0.9298. (0.4078)
+treat x time_to_treat = 10     -0.2036 (0.3082)  -0.2036 (0.3220)
+treat x time_to_treat = 11     -0.2196 (0.9204)  -0.2196 (0.9615)
+treat x time_to_treat = 12     -0.1062 (0.7960)  -0.1062 (0.8315)
+treat x time_to_treat = 13      0.0696 (0.9841)    0.0696 (1.028)
+treat x time_to_treat = 14     -0.9421 (0.5315)  -0.9421 (0.5552)
+treat x time_to_treat = 15     -0.0792 (0.6863)  -0.0792 (0.7169)
+treat x time_to_treat = 16     -0.7101 (0.4456)  -0.7101 (0.4655)
+treat x time_to_treat = 17     -0.1228 (0.7312)  -0.1228 (0.7638)
+treat x time_to_treat = 18     -0.5304 (0.2935)  -0.5304 (0.3066)
+treat x time_to_treat = 19      0.8562 (0.6778)   0.8562 (0.7080)
+treat x time_to_treat = 20     -0.4393 (0.7772)  -0.4393 (0.8118)
+treat x time_to_treat = 21     -0.7686 (0.5080)  -0.7686 (0.5307)
+treat x time_to_treat = 22     -0.1553 (0.8707)  -0.1553 (0.9095)
+treat x time_to_treat = 23    -0.8011. (0.3246) -0.8011. (0.3391)
+treat x time_to_treat = 24     -0.6407 (0.8895)  -0.6407 (0.9291)
+treat x time_to_treat = 25      0.0028 (0.4542)   0.0028 (0.4744)
+treat x time_to_treat = 26     -0.2760 (0.3953)  -0.2760 (0.4129)
+treat x time_to_treat = 27     -0.7101 (0.7407)  -0.7101 (0.7737)
+treat x time_to_treat = 28     -0.4960 (0.7315)  -0.4960 (0.7641)
+treat x time_to_treat = 29      0.8280 (0.7297)   0.8280 (0.7623)
+treat x time_to_treat = 30    -0.9416* (0.2473) -0.9416* (0.2583)
+treat x time_to_treat = 31     -0.3521 (0.4833)  -0.3521 (0.5049)
+treat x time_to_treat = 32     -0.6362 (0.6727)  -0.6362 (0.7027)
+treat x time_to_treat = 33     -0.6482 (0.4754)  -0.6482 (0.4966)
+treat x time_to_treat = 34      0.8137 (0.6115)   0.8137 (0.6388)
+treat x time_to_treat = 35     -0.4619 (0.3372)  -0.4619 (0.3522)
+treat x time_to_treat = 36     -0.3155 (0.6364)  -0.3155 (0.6648)
+treat x time_to_treat = 37     -0.6149 (0.4560)  -0.6149 (0.4764)
+treat x time_to_treat = 38     -0.2864 (0.3167)  -0.2864 (0.3308)
+treat x time_to_treat = 39     -0.4014 (0.8301)  -0.4014 (0.8671)
+treat x time_to_treat = 40    -0.8662. (0.3743) -0.8662. (0.3910)
+treat x time_to_treat = 41     -0.8840 (0.5094)  -0.8840 (0.5322)
+treat x time_to_treat = 42      0.0106 (0.4602)   0.0106 (0.4808)
+treat x time_to_treat = 43     -0.1476 (0.4263)  -0.1476 (0.4453)
+treat x time_to_treat = 44     -0.5009 (0.6852)  -0.5009 (0.7158)
+treat x time_to_treat = 45     -0.1419 (0.8908)  -0.1419 (0.9306)
+treat x time_to_treat = 46      0.1936 (0.3516)   0.1936 (0.3672)
+treat x time_to_treat = 47    -0.7214. (0.3150) -0.7214. (0.3291)
+treat x time_to_treat = 48     -0.0363 (0.1747)  -0.0363 (0.1825)
+treat x time_to_treat = 49    -0.4281* (0.1458) -0.4281* (0.1523)
+treat x time_to_treat = 50    -0.9087* (0.2263) -0.9087* (0.2364)
+treat x time_to_treat = 51      0.2435 (0.8145)   0.2435 (0.8508)
+treat x time_to_treat = 52      -1.087 (0.8033)   -1.087 (0.8391)
+treat x time_to_treat = 53      0.1854 (0.7768)   0.1854 (0.8114)
+treat x time_to_treat = 54      0.3018 (0.4310)   0.3018 (0.4502)
+treat x time_to_treat = 55     -0.4797 (0.3819)  -0.4797 (0.3989)
+treat x time_to_treat = 56      0.1216 (0.4580)   0.1216 (0.4785)
+treat x time_to_treat = 57     -0.0490 (0.3891)  -0.0490 (0.4064)
+treat x time_to_treat = 58     -1.589. (0.6641)  -1.589. (0.6937)
+treat x time_to_treat = 59      0.3491 (0.5774)   0.3491 (0.6031)
+treat x time_to_treat = 60    -0.6224* (0.1894) -0.6224* (0.1979)
+treat x time_to_treat = 61     -0.3490 (0.7074)  -0.3490 (0.7389)
+treat x time_to_treat = 62    -0.8917. (0.4157) -0.8917. (0.4342)
+treat x time_to_treat = 63      0.8375 (0.4950)   0.8375 (0.5171)
+treat x time_to_treat = 64       0.3259 (1.361)    0.3259 (1.421)
+treat x time_to_treat = 65      1.322* (0.3537)   1.322* (0.3695)
+treat x time_to_treat = 66     -1.121* (0.3317)  -1.121* (0.3465)
+treat x time_to_treat = 67       1.016 (0.5612)    1.016 (0.5862)
+treat x time_to_treat = 68    -0.7283* (0.2723) -0.7283. (0.2844)
+treat x time_to_treat = 69        1.088 (1.129)     1.088 (1.180)
+treat x time_to_treat = 70      0.1949 (0.3456)   0.1949 (0.3610)
+treat x time_to_treat = 71     -0.9043 (0.6670)  -0.9043 (0.6967)
+treat x time_to_treat = 72      0.2422 (0.5097)   0.2422 (0.5325)
+treat x time_to_treat = 73     -0.3636 (0.5946)  -0.3636 (0.6211)
+treat x time_to_treat = 74        1.105 (1.001)     1.105 (1.045)
+treat x time_to_treat = 75    -0.6031. (0.2773) -0.6031. (0.2896)
+treat x time_to_treat = 76      0.6115 (0.4054)   0.6115 (0.4235)
+treat x time_to_treat = 77     -0.1716 (0.4389)  -0.1716 (0.4585)
+treat x time_to_treat = 78       -1.044 (1.094)    -1.044 (1.143)
+treat x time_to_treat = 79     1.567** (0.3249)  1.567** (0.3394)
+treat x time_to_treat = 80     -0.2395 (0.4579)  -0.2395 (0.4783)
+num_house_SNAP                   5.045. (2.418)     5.045 (2.526)
+weighted_social_vulnerability   0.0086 (0.0163)   0.0086 (0.0170)
+red_ratio                        -2.055 (1.177)    -2.055 (1.229)
+Fixed-Effects:                ----------------- -----------------
+precinct                                    Yes               Yes
+week                                        Yes               Yes
+_____________________________ _________________ _________________
+S.E.: Clustered                    by: precinct      by: precinct
+Observations                              5,160             5,160
+R2                                      0.28779           0.28779
+Within R2                               0.10200           0.10200
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+OLS estimation, Dep. Var.: n
+Observations: 5,160
+Weights: weighted_pop
+Fixed-effects: time: 2,  treat: 2
+Standard-errors: Clustered (precinct) 
+                               Estimate Std. Error   t value Pr(>|t|)    
+did                           -0.962474   0.254410 -3.783166 0.012848 *  
+num_house_SNAP                 5.248974   2.126722  2.468106 0.056662 .  
+weighted_social_vulnerability -0.003950   0.013270 -0.297649 0.777942    
+red_ratio                     -2.794659   1.400059 -1.996101 0.102448    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 1.85182     Adj. R2: 0.079034
+                Within R2: 0.05189 
+Step 1 of 2: Computing test statistic....
+  |                                                  | 0 % ~calculating    |+++                                               | 4 % ~01s            |+++++                                             | 8 % ~01s            |+++++++                                           | 12% ~01s            |+++++++++                                         | 17% ~01s            |+++++++++++                                       | 21% ~01s            |+++++++++++++                                     | 25% ~01s            |+++++++++++++++                                   | 29% ~01s            |+++++++++++++++++                                 | 33% ~00s            |+++++++++++++++++++                               | 38% ~00s            |+++++++++++++++++++++                             | 42% ~00s            |+++++++++++++++++++++++                           | 46% ~00s            |+++++++++++++++++++++++++                         | 50% ~00s            |++++++++++++++++++++++++++++                      | 54% ~00s            |++++++++++++++++++++++++++++++                    | 58% ~00s            |++++++++++++++++++++++++++++++++                  | 62% ~00s            |++++++++++++++++++++++++++++++++++                | 67% ~00s            |++++++++++++++++++++++++++++++++++++              | 71% ~00s            |++++++++++++++++++++++++++++++++++++++            | 75% ~00s            |++++++++++++++++++++++++++++++++++++++++          | 79% ~00s            |++++++++++++++++++++++++++++++++++++++++++        | 83% ~00s            |++++++++++++++++++++++++++++++++++++++++++++      | 88% ~00s            |++++++++++++++++++++++++++++++++++++++++++++++    | 92% ~00s            |++++++++++++++++++++++++++++++++++++++++++++++++  | 96% ~00s            |++++++++++++++++++++++++++++++++++++++++++++++++++| 100% elapsed=01s  
+Step 2 of 2: Simulating limiting distribution of test statistic....
+Reference: Callaway, Brantly and Pedro H.C. Sant'Anna.  "Difference-in-Differences with Multiple Time Periods." Journal of Econometrics, Vol. 225, No. 2, pp. 200-230, 2021. <https://doi.org/10.1016/j.jeconom.2020.12.001>, <https://arxiv.org/abs/1803.09015> 
+Cramer von Mises: 
+  Test Statistic:  1070.671 
+  Critical Value:  912.4412 
+  P-value       :  0 
+ 
+Clustering on   :  precinct, 
+X formula       :  ~ num_house_SNAP + weighted_social_vulnerability + red_ratio 
+                                         pois_est
+Dependent Var.:                                 n
+                                                 
+treat x time_to_treat = -160      0.0005 (0.0030)
+treat x time_to_treat = -159     -0.0014 (0.0010)
+treat x time_to_treat = -158      0.0017 (0.0017)
+treat x time_to_treat = -157    0.0035** (0.0011)
+treat x time_to_treat = -156      0.0035 (0.0021)
+treat x time_to_treat = -155    0.0039** (0.0015)
+treat x time_to_treat = -154     0.0021. (0.0011)
+treat x time_to_treat = -153      0.0010 (0.0015)
+treat x time_to_treat = -152      0.0014 (0.0013)
+treat x time_to_treat = -151      0.0008 (0.0008)
+treat x time_to_treat = -150     0.0029. (0.0015)
+treat x time_to_treat = -149      0.0017 (0.0025)
+treat x time_to_treat = -148   0.0021*** (0.0006)
+treat x time_to_treat = -147     0.0034* (0.0016)
+treat x time_to_treat = -146      0.0030 (0.0024)
+treat x time_to_treat = -145     5.26e-5 (0.0017)
+treat x time_to_treat = -144     0.0036. (0.0020)
+treat x time_to_treat = -143   0.0014*** (0.0004)
+treat x time_to_treat = -142     0.0019* (0.0008)
+treat x time_to_treat = -141      0.0011 (0.0019)
+treat x time_to_treat = -140     -0.0014 (0.0020)
+treat x time_to_treat = -139      0.0013 (0.0015)
+treat x time_to_treat = -138      0.0021 (0.0017)
+treat x time_to_treat = -137     -0.0012 (0.0012)
+treat x time_to_treat = -136      0.0017 (0.0016)
+treat x time_to_treat = -135      0.0018 (0.0022)
+treat x time_to_treat = -134      0.0029 (0.0020)
+treat x time_to_treat = -127      0.0013 (0.0029)
+treat x time_to_treat = -126   0.0028*** (0.0006)
+treat x time_to_treat = -125      0.0016 (0.0013)
+treat x time_to_treat = -124      0.0030 (0.0031)
+treat x time_to_treat = -123      0.0026 (0.0016)
+treat x time_to_treat = -122      0.0023 (0.0015)
+treat x time_to_treat = -121      0.0006 (0.0015)
+treat x time_to_treat = -120     0.0045* (0.0021)
+treat x time_to_treat = -119    -2.86e-5 (0.0021)
+treat x time_to_treat = -118      0.0012 (0.0027)
+treat x time_to_treat = -117     0.0022* (0.0008)
+treat x time_to_treat = -116      0.0017 (0.0020)
+treat x time_to_treat = -115     1.88e-6 (0.0011)
+treat x time_to_treat = -114      0.0011 (0.0017)
+treat x time_to_treat = -113     0.0033* (0.0014)
+treat x time_to_treat = -112     0.0021. (0.0011)
+treat x time_to_treat = -111     -0.0005 (0.0020)
+treat x time_to_treat = -110   -0.0029** (0.0010)
+treat x time_to_treat = -109      0.0019 (0.0016)
+treat x time_to_treat = -108      0.0025 (0.0028)
+treat x time_to_treat = -107      0.0024 (0.0016)
+treat x time_to_treat = -106     -0.0011 (0.0009)
+treat x time_to_treat = -105    -0.0038. (0.0022)
+treat x time_to_treat = -104      0.0011 (0.0029)
+treat x time_to_treat = -103      0.0021 (0.0014)
+treat x time_to_treat = -102     0.0027. (0.0014)
+treat x time_to_treat = -101     0.0035* (0.0018)
+treat x time_to_treat = -100      0.0014 (0.0019)
+treat x time_to_treat = -99     0.0053** (0.0018)
+treat x time_to_treat = -98       0.0004 (0.0015)
+treat x time_to_treat = -97       0.0001 (0.0010)
+treat x time_to_treat = -96      0.0025* (0.0010)
+treat x time_to_treat = -95      -0.0005 (0.0016)
+treat x time_to_treat = -94     0.0036** (0.0013)
+treat x time_to_treat = -93      -0.0007 (0.0008)
+treat x time_to_treat = -92      0.0026. (0.0013)
+treat x time_to_treat = -91      0.0031. (0.0017)
+treat x time_to_treat = -90     0.0042** (0.0016)
+treat x time_to_treat = -89       0.0003 (0.0014)
+treat x time_to_treat = -88       0.0003 (0.0010)
+treat x time_to_treat = -87      0.0029* (0.0012)
+treat x time_to_treat = -86       0.0011 (0.0014)
+treat x time_to_treat = -85      -0.0004 (0.0016)
+treat x time_to_treat = -84       0.0008 (0.0007)
+treat x time_to_treat = -83      0.0030* (0.0012)
+treat x time_to_treat = -82       0.0028 (0.0027)
+treat x time_to_treat = -69      -0.0008 (0.0011)
+treat x time_to_treat = -68       0.0026 (0.0023)
+treat x time_to_treat = -67      -0.0011 (0.0007)
+treat x time_to_treat = -66      -0.0013 (0.0022)
+treat x time_to_treat = -65       0.0005 (0.0019)
+treat x time_to_treat = -64      0.0031* (0.0015)
+treat x time_to_treat = -63       0.0004 (0.0005)
+treat x time_to_treat = -62       0.0015 (0.0013)
+treat x time_to_treat = -61      0.0038. (0.0020)
+treat x time_to_treat = -60      -0.0009 (0.0011)
+treat x time_to_treat = -59       0.0006 (0.0014)
+treat x time_to_treat = -58     0.0027** (0.0009)
+treat x time_to_treat = -57      0.0024* (0.0011)
+treat x time_to_treat = -56       0.0013 (0.0013)
+treat x time_to_treat = -55       0.0037 (0.0029)
+treat x time_to_treat = -54       0.0012 (0.0009)
+treat x time_to_treat = -53       0.0003 (0.0025)
+treat x time_to_treat = -52      0.0023* (0.0011)
+treat x time_to_treat = -51       0.0009 (0.0013)
+treat x time_to_treat = -50      -0.0004 (0.0016)
+treat x time_to_treat = -49       0.0027 (0.0021)
+treat x time_to_treat = -48      0.0025* (0.0010)
+treat x time_to_treat = -47       0.0015 (0.0011)
+treat x time_to_treat = -46      0.0020. (0.0010)
+treat x time_to_treat = -45       0.0010 (0.0017)
+treat x time_to_treat = -44     0.0028** (0.0011)
+treat x time_to_treat = -43       0.0016 (0.0015)
+treat x time_to_treat = -42       0.0011 (0.0012)
+treat x time_to_treat = -41      0.0023. (0.0012)
+treat x time_to_treat = -40       0.0007 (0.0021)
+treat x time_to_treat = -39       0.0003 (0.0014)
+treat x time_to_treat = -38       0.0012 (0.0012)
+treat x time_to_treat = -37      0.0018* (0.0007)
+treat x time_to_treat = -36      0.0008. (0.0005)
+treat x time_to_treat = -35    0.0028*** (0.0007)
+treat x time_to_treat = -34       0.0008 (0.0006)
+treat x time_to_treat = -33       0.0014 (0.0012)
+treat x time_to_treat = -32      0.0018* (0.0008)
+treat x time_to_treat = -31       0.0003 (0.0007)
+treat x time_to_treat = -30    0.0025*** (0.0007)
+treat x time_to_treat = -29      -0.0009 (0.0007)
+treat x time_to_treat = -28       0.0006 (0.0015)
+treat x time_to_treat = -19   -0.0391*** (0.0037)
+treat x time_to_treat = -18       0.0001 (0.0007)
+treat x time_to_treat = -17      0.0011. (0.0006)
+treat x time_to_treat = -16      0.0018* (0.0009)
+treat x time_to_treat = -15      0.0022* (0.0009)
+treat x time_to_treat = -14       0.0004 (0.0008)
+treat x time_to_treat = -13       0.0016 (0.0017)
+treat x time_to_treat = -12       0.0016 (0.0011)
+treat x time_to_treat = -11       0.0014 (0.0011)
+treat x time_to_treat = -10       0.0004 (0.0010)
+treat x time_to_treat = -9        0.0012 (0.0017)
+treat x time_to_treat = -8        0.0034 (0.0024)
+treat x time_to_treat = -7       -0.0002 (0.0027)
+treat x time_to_treat = -6       -0.0002 (0.0012)
+treat x time_to_treat = -5       0.0020* (0.0008)
+treat x time_to_treat = -4       0.0030* (0.0012)
+treat x time_to_treat = -3        0.0003 (0.0008)
+treat x time_to_treat = -2        0.0016 (0.0013)
+treat x time_to_treat = 0         0.0031 (0.0022)
+treat x time_to_treat = 1         0.0014 (0.0010)
+treat x time_to_treat = 2        -0.0007 (0.0008)
+treat x time_to_treat = 3         0.0020 (0.0014)
+treat x time_to_treat = 4         0.0020 (0.0021)
+treat x time_to_treat = 5        -0.0003 (0.0009)
+treat x time_to_treat = 6         0.0008 (0.0018)
+treat x time_to_treat = 7        -0.0011 (0.0018)
+treat x time_to_treat = 8       -0.0031* (0.0015)
+treat x time_to_treat = 9       -0.0016* (0.0007)
+treat x time_to_treat = 10       -0.0002 (0.0006)
+treat x time_to_treat = 11       -0.0002 (0.0015)
+treat x time_to_treat = 12      -6.63e-5 (0.0014)
+treat x time_to_treat = 13        0.0004 (0.0021)
+treat x time_to_treat = 14      -0.0017. (0.0009)
+treat x time_to_treat = 15       7.82e-5 (0.0018)
+treat x time_to_treat = 16       -0.0012 (0.0012)
+treat x time_to_treat = 17      -5.21e-5 (0.0015)
+treat x time_to_treat = 18       -0.0010 (0.0009)
+treat x time_to_treat = 19        0.0015 (0.0011)
+treat x time_to_treat = 20       -0.0007 (0.0019)
+treat x time_to_treat = 21       -0.0014 (0.0014)
+treat x time_to_treat = 22       -0.0001 (0.0017)
+treat x time_to_treat = 23      -0.0018* (0.0007)
+treat x time_to_treat = 24       -0.0010 (0.0020)
+treat x time_to_treat = 25        0.0002 (0.0011)
+treat x time_to_treat = 26       -0.0004 (0.0012)
+treat x time_to_treat = 27       -0.0010 (0.0014)
+treat x time_to_treat = 28       -0.0008 (0.0017)
+treat x time_to_treat = 29        0.0021 (0.0014)
+treat x time_to_treat = 30    -0.0015*** (0.0004)
+treat x time_to_treat = 31       -0.0007 (0.0015)
+treat x time_to_treat = 32       -0.0011 (0.0013)
+treat x time_to_treat = 33       -0.0019 (0.0019)
+treat x time_to_treat = 34        0.0024 (0.0016)
+treat x time_to_treat = 35       -0.0011 (0.0009)
+treat x time_to_treat = 36       -0.0006 (0.0020)
+treat x time_to_treat = 37       -0.0016 (0.0016)
+treat x time_to_treat = 38       -0.0005 (0.0010)
+treat x time_to_treat = 39       -0.0007 (0.0023)
+treat x time_to_treat = 40      -0.0033. (0.0020)
+treat x time_to_treat = 41       -0.0021 (0.0018)
+treat x time_to_treat = 42        0.0001 (0.0009)
+treat x time_to_treat = 43       -0.0001 (0.0010)
+treat x time_to_treat = 44       -0.0013 (0.0027)
+treat x time_to_treat = 45      -5.14e-5 (0.0027)
+treat x time_to_treat = 46        0.0012 (0.0013)
+treat x time_to_treat = 47      -0.0028* (0.0013)
+treat x time_to_treat = 48        0.0007 (0.0009)
+treat x time_to_treat = 49      -0.0010* (0.0005)
+treat x time_to_treat = 50    -0.0027*** (0.0005)
+treat x time_to_treat = 51        0.0009 (0.0021)
+treat x time_to_treat = 52       -0.0023 (0.0024)
+treat x time_to_treat = 53        0.0007 (0.0018)
+treat x time_to_treat = 54        0.0007 (0.0010)
+treat x time_to_treat = 55       -0.0015 (0.0015)
+treat x time_to_treat = 56        0.0006 (0.0012)
+treat x time_to_treat = 57        0.0002 (0.0011)
+treat x time_to_treat = 58      -0.0030* (0.0014)
+treat x time_to_treat = 59        0.0013 (0.0015)
+treat x time_to_treat = 60      -0.0012* (0.0006)
+treat x time_to_treat = 61       -0.0005 (0.0015)
+treat x time_to_treat = 62      -0.0023. (0.0013)
+treat x time_to_treat = 63        0.0011 (0.0008)
+treat x time_to_treat = 64        0.0009 (0.0028)
+treat x time_to_treat = 65      0.0023** (0.0007)
+treat x time_to_treat = 66    -0.0026*** (0.0006)
+treat x time_to_treat = 67       0.0024. (0.0013)
+treat x time_to_treat = 68     -0.0014** (0.0005)
+treat x time_to_treat = 69        0.0020 (0.0016)
+treat x time_to_treat = 70        0.0005 (0.0008)
+treat x time_to_treat = 71       -0.0018 (0.0016)
+treat x time_to_treat = 72        0.0009 (0.0013)
+treat x time_to_treat = 73       -0.0006 (0.0015)
+treat x time_to_treat = 74        0.0023 (0.0021)
+treat x time_to_treat = 75       -0.0012 (0.0009)
+treat x time_to_treat = 76        0.0010 (0.0008)
+treat x time_to_treat = 77       -0.0001 (0.0011)
+treat x time_to_treat = 78       -0.0020 (0.0030)
+treat x time_to_treat = 79     0.0032*** (0.0010)
+treat x time_to_treat = 80       -0.0003 (0.0013)
+num_house_SNAP                     2.662* (1.184)
+weighted_social_vulnerability     0.0025 (0.0119)
+red_ratio                        -1.409. (0.7241)
+Fixed-Effects:                -------------------
+precinct                                      Yes
+week                                          Yes
+_____________________________ ___________________
+S.E.: Clustered                      by: precinct
+Observations                                5,160
+Squared Cor.                              0.25379
+Pseudo R2                                 -1.4509
+BIC                                 122,855,713.6
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Poisson estimation, Dep. Var.: n
+Observations: 5,160
+Weights: weighted_pop
+Fixed-effects: time: 2,  treat: 2
+Standard-errors: Clustered (precinct) 
+                               Estimate Std. Error    z value  Pr(>|z|)    
+did                           -0.001656   0.000137 -12.048147 < 2.2e-16 ***
+num_house_SNAP                 2.873776   0.956158   3.005545 0.0026511 ** 
+weighted_social_vulnerability -0.003968   0.008614  -0.460630 0.6450642    
+red_ratio                     -1.944382   0.769260  -2.527600 0.0114845 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Log-Likelihood: -68,205,578.0   Adj. Pseudo R2: -1.72141
+           BIC: 136,411,215.9     Squared Cor.: 0.05864 
+
+Call:
+zeroinfl(formula = n ~ i(time_to_treat, treat, ref = -1) + weighted_social_vulnerability + red_ratio + 
+    num_house_SNAP | precinct + week, data = dfw_count, dist = "negbin")
+
+Pearson residuals:
+    Min      1Q  Median      3Q     Max 
+-1.4220 -0.8132 -0.2247  0.5293  7.5393 
+
+Count model coefficients (negbin with log link):
+                                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                           -1.037e-01  2.510e-01  -0.413 0.679693    
+i(time_to_treat, treat, ref = -1)-160 -1.337e-03  1.580e-03  -0.846 0.397346    
+i(time_to_treat, treat, ref = -1)-159 -1.258e-03  1.450e-03  -0.867 0.385748    
+i(time_to_treat, treat, ref = -1)-158 -3.558e-05  1.240e-03  -0.029 0.977104    
+i(time_to_treat, treat, ref = -1)-157  8.705e-04  1.114e-03   0.781 0.434718    
+i(time_to_treat, treat, ref = -1)-156  8.835e-04  1.114e-03   0.793 0.427718    
+i(time_to_treat, treat, ref = -1)-155  2.045e-03  1.146e-03   1.785 0.074246 .  
+i(time_to_treat, treat, ref = -1)-154  1.202e-03  1.127e-03   1.066 0.286288    
+i(time_to_treat, treat, ref = -1)-153 -6.377e-04  1.311e-03  -0.487 0.626548    
+i(time_to_treat, treat, ref = -1)-152  1.441e-03  1.033e-03   1.394 0.163363    
+i(time_to_treat, treat, ref = -1)-151  2.321e-04  1.296e-03   0.179 0.857916    
+i(time_to_treat, treat, ref = -1)-150  2.003e-03  1.038e-03   1.928 0.053794 .  
+i(time_to_treat, treat, ref = -1)-149 -9.666e-06  1.256e-03  -0.008 0.993861    
+i(time_to_treat, treat, ref = -1)-148  1.311e-03  1.150e-03   1.140 0.254362    
+i(time_to_treat, treat, ref = -1)-147  1.569e-03  1.018e-03   1.542 0.123156    
+i(time_to_treat, treat, ref = -1)-146  1.297e-03  1.148e-03   1.130 0.258425    
+i(time_to_treat, treat, ref = -1)-145  5.517e-04  1.251e-03   0.441 0.659183    
+i(time_to_treat, treat, ref = -1)-144  2.760e-03  9.869e-04   2.797 0.005161 ** 
+i(time_to_treat, treat, ref = -1)-143  1.319e-03  1.085e-03   1.216 0.224049    
+i(time_to_treat, treat, ref = -1)-142  2.488e-03  1.006e-03   2.473 0.013398 *  
+i(time_to_treat, treat, ref = -1)-141 -2.031e-04  1.292e-03  -0.157 0.875086    
+i(time_to_treat, treat, ref = -1)-140 -8.851e-04  1.395e-03  -0.634 0.525887    
+i(time_to_treat, treat, ref = -1)-139 -1.933e-04  1.324e-03  -0.146 0.883903    
+i(time_to_treat, treat, ref = -1)-138  8.636e-04  1.117e-03   0.773 0.439536    
+i(time_to_treat, treat, ref = -1)-137 -1.762e-03  1.493e-03  -1.180 0.238053    
+i(time_to_treat, treat, ref = -1)-136  1.657e-03  1.110e-03   1.493 0.135402    
+i(time_to_treat, treat, ref = -1)-135  4.045e-04  1.246e-03   0.325 0.745507    
+i(time_to_treat, treat, ref = -1)-134 -4.374e-03  1.966e-03  -2.225 0.026098 *  
+i(time_to_treat, treat, ref = -1)-127 -4.422e-03  1.962e-03  -2.254 0.024224 *  
+i(time_to_treat, treat, ref = -1)-126  1.144e-03  1.098e-03   1.042 0.297468    
+i(time_to_treat, treat, ref = -1)-125 -4.685e-04  1.240e-03  -0.378 0.705675    
+i(time_to_treat, treat, ref = -1)-124  4.295e-04  1.275e-03   0.337 0.736301    
+i(time_to_treat, treat, ref = -1)-123 -2.259e-04  1.336e-03  -0.169 0.865709    
+i(time_to_treat, treat, ref = -1)-122  5.759e-04  1.112e-03   0.518 0.604676    
+i(time_to_treat, treat, ref = -1)-121 -2.772e-05  1.229e-03  -0.023 0.982003    
+i(time_to_treat, treat, ref = -1)-120  2.438e-03  9.439e-04   2.583 0.009798 ** 
+i(time_to_treat, treat, ref = -1)-119 -1.053e-03  1.348e-03  -0.781 0.434650    
+i(time_to_treat, treat, ref = -1)-118 -1.405e-03  1.410e-03  -0.997 0.318909    
+i(time_to_treat, treat, ref = -1)-117 -1.853e-04  1.204e-03  -0.154 0.877709    
+i(time_to_treat, treat, ref = -1)-116  6.810e-04  1.149e-03   0.593 0.553226    
+i(time_to_treat, treat, ref = -1)-115  8.082e-04  1.097e-03   0.737 0.461124    
+i(time_to_treat, treat, ref = -1)-114  2.038e-03  9.768e-04   2.086 0.036986 *  
+i(time_to_treat, treat, ref = -1)-113  7.695e-04  1.090e-03   0.706 0.480147    
+i(time_to_treat, treat, ref = -1)-112  2.278e-04  1.208e-03   0.189 0.850365    
+i(time_to_treat, treat, ref = -1)-111 -3.624e-03  1.779e-03  -2.037 0.041620 *  
+i(time_to_treat, treat, ref = -1)-110 -4.462e-03  1.956e-03  -2.282 0.022513 *  
+i(time_to_treat, treat, ref = -1)-109 -3.668e-04  1.261e-03  -0.291 0.771199    
+i(time_to_treat, treat, ref = -1)-108 -6.459e-04  1.316e-03  -0.491 0.623607    
+i(time_to_treat, treat, ref = -1)-107 -6.249e-04  1.315e-03  -0.475 0.634556    
+i(time_to_treat, treat, ref = -1)-106 -2.962e-03  1.643e-03  -1.803 0.071415 .  
+i(time_to_treat, treat, ref = -1)-105 -5.501e-03  2.222e-03  -2.476 0.013287 *  
+i(time_to_treat, treat, ref = -1)-104 -2.973e-03  1.646e-03  -1.806 0.070864 .  
+i(time_to_treat, treat, ref = -1)-103 -3.421e-04  1.245e-03  -0.275 0.783505    
+i(time_to_treat, treat, ref = -1)-102  7.494e-04  1.104e-03   0.679 0.497213    
+i(time_to_treat, treat, ref = -1)-101  1.378e-03  1.111e-03   1.240 0.215064    
+i(time_to_treat, treat, ref = -1)-100 -1.373e-04  1.235e-03  -0.111 0.911469    
+i(time_to_treat, treat, ref = -1)-99   2.472e-03  1.036e-03   2.386 0.017051 *  
+i(time_to_treat, treat, ref = -1)-98  -1.544e-04  1.197e-03  -0.129 0.897390    
+i(time_to_treat, treat, ref = -1)-97  -1.992e-04  1.197e-03  -0.166 0.867855    
+i(time_to_treat, treat, ref = -1)-96   5.890e-04  1.112e-03   0.529 0.596491    
+i(time_to_treat, treat, ref = -1)-95  -6.494e-04  1.296e-03  -0.501 0.616453    
+i(time_to_treat, treat, ref = -1)-94   1.258e-03  1.073e-03   1.173 0.240758    
+i(time_to_treat, treat, ref = -1)-93   5.931e-04  1.116e-03   0.531 0.595239    
+i(time_to_treat, treat, ref = -1)-92   1.795e-03  1.014e-03   1.771 0.076600 .  
+i(time_to_treat, treat, ref = -1)-91   2.275e-03  9.925e-04   2.292 0.021879 *  
+i(time_to_treat, treat, ref = -1)-90   3.161e-03  8.936e-04   3.537 0.000405 ***
+i(time_to_treat, treat, ref = -1)-89   1.213e-03  1.068e-03   1.136 0.256091    
+i(time_to_treat, treat, ref = -1)-88   1.016e-04  1.166e-03   0.087 0.930560    
+i(time_to_treat, treat, ref = -1)-87   5.415e-04  1.176e-03   0.460 0.645278    
+i(time_to_treat, treat, ref = -1)-86   6.167e-04  1.125e-03   0.548 0.583530    
+i(time_to_treat, treat, ref = -1)-85   1.031e-03  1.085e-03   0.951 0.341851    
+i(time_to_treat, treat, ref = -1)-84   1.733e-03  1.003e-03   1.728 0.084035 .  
+i(time_to_treat, treat, ref = -1)-83   1.382e-03  1.038e-03   1.331 0.183144    
+i(time_to_treat, treat, ref = -1)-82  -1.930e-03  1.464e-03  -1.319 0.187323    
+i(time_to_treat, treat, ref = -1)-69  -5.566e-03  2.216e-03  -2.512 0.012015 *  
+i(time_to_treat, treat, ref = -1)-68   2.039e-03  1.022e-03   1.995 0.046049 *  
+i(time_to_treat, treat, ref = -1)-67  -1.489e-03  1.382e-03  -1.077 0.281558    
+i(time_to_treat, treat, ref = -1)-66  -2.478e-03  1.533e-03  -1.617 0.105958    
+i(time_to_treat, treat, ref = -1)-65  -8.047e-04  1.287e-03  -0.625 0.531723    
+i(time_to_treat, treat, ref = -1)-64   1.412e-03  1.062e-03   1.329 0.183793    
+i(time_to_treat, treat, ref = -1)-63   4.436e-04  1.150e-03   0.386 0.699754    
+i(time_to_treat, treat, ref = -1)-62   3.120e-03  9.012e-04   3.462 0.000535 ***
+i(time_to_treat, treat, ref = -1)-61   1.435e-03  1.033e-03   1.389 0.164890    
+i(time_to_treat, treat, ref = -1)-60  -4.514e-04  1.240e-03  -0.364 0.715849    
+i(time_to_treat, treat, ref = -1)-59  -2.468e-03  1.532e-03  -1.611 0.107247    
+i(time_to_treat, treat, ref = -1)-58   8.010e-04  1.090e-03   0.735 0.462419    
+i(time_to_treat, treat, ref = -1)-57   6.014e-04  1.122e-03   0.536 0.592138    
+i(time_to_treat, treat, ref = -1)-56  -7.829e-04  1.280e-03  -0.612 0.540744    
+i(time_to_treat, treat, ref = -1)-55   5.278e-04  1.119e-03   0.472 0.637159    
+i(time_to_treat, treat, ref = -1)-54  -1.673e-04  1.204e-03  -0.139 0.889471    
+i(time_to_treat, treat, ref = -1)-53  -7.466e-04  1.289e-03  -0.579 0.562380    
+i(time_to_treat, treat, ref = -1)-52   5.415e-04  1.114e-03   0.486 0.626938    
+i(time_to_treat, treat, ref = -1)-51   1.977e-03  9.897e-04   1.997 0.045803 *  
+i(time_to_treat, treat, ref = -1)-50   3.578e-04  1.146e-03   0.312 0.754964    
+i(time_to_treat, treat, ref = -1)-49   2.955e-03  9.775e-04   3.023 0.002506 ** 
+i(time_to_treat, treat, ref = -1)-48   2.482e-03  9.547e-04   2.600 0.009325 ** 
+i(time_to_treat, treat, ref = -1)-47   1.246e-03  1.062e-03   1.173 0.240636    
+i(time_to_treat, treat, ref = -1)-46   2.381e-03  9.541e-04   2.495 0.012593 *  
+i(time_to_treat, treat, ref = -1)-45   2.061e-03  9.769e-04   2.110 0.034851 *  
+i(time_to_treat, treat, ref = -1)-44   2.380e-03  9.542e-04   2.494 0.012644 *  
+i(time_to_treat, treat, ref = -1)-43   2.997e-03  9.086e-04   3.298 0.000973 ***
+i(time_to_treat, treat, ref = -1)-42   4.627e-03  8.140e-04   5.684 1.31e-08 ***
+i(time_to_treat, treat, ref = -1)-41   3.892e-03  8.518e-04   4.569 4.90e-06 ***
+i(time_to_treat, treat, ref = -1)-40   3.374e-03  8.872e-04   3.803 0.000143 ***
+i(time_to_treat, treat, ref = -1)-39   2.393e-03  9.543e-04   2.508 0.012144 *  
+i(time_to_treat, treat, ref = -1)-38   3.451e-03  8.740e-04   3.948 7.86e-05 ***
+i(time_to_treat, treat, ref = -1)-37   3.410e-03  8.805e-04   3.873 0.000107 ***
+i(time_to_treat, treat, ref = -1)-36   2.915e-03  9.167e-04   3.180 0.001474 ** 
+i(time_to_treat, treat, ref = -1)-35   3.499e-03  8.803e-04   3.974 7.06e-05 ***
+i(time_to_treat, treat, ref = -1)-34   2.113e-03  9.861e-04   2.143 0.032094 *  
+i(time_to_treat, treat, ref = -1)-33   2.527e-03  9.566e-04   2.642 0.008239 ** 
+i(time_to_treat, treat, ref = -1)-32   3.765e-03  8.624e-04   4.366 1.27e-05 ***
+i(time_to_treat, treat, ref = -1)-31   2.274e-03  9.654e-04   2.356 0.018497 *  
+i(time_to_treat, treat, ref = -1)-30   3.241e-03  8.938e-04   3.627 0.000287 ***
+i(time_to_treat, treat, ref = -1)-29   1.372e-03  1.035e-03   1.326 0.184889    
+i(time_to_treat, treat, ref = -1)-28   2.197e-03  9.736e-04   2.257 0.024037 *  
+i(time_to_treat, treat, ref = -1)-19  -5.996e-02  3.362e+00  -0.018 0.985771    
+i(time_to_treat, treat, ref = -1)-18   2.083e-03  9.768e-04   2.133 0.032932 *  
+i(time_to_treat, treat, ref = -1)-17   2.850e-03  9.322e-04   3.057 0.002236 ** 
+i(time_to_treat, treat, ref = -1)-16   2.585e-03  9.475e-04   2.728 0.006369 ** 
+i(time_to_treat, treat, ref = -1)-15   3.288e-03  8.938e-04   3.679 0.000234 ***
+i(time_to_treat, treat, ref = -1)-14   1.950e-03  9.911e-04   1.968 0.049090 *  
+i(time_to_treat, treat, ref = -1)-13   1.420e-03  1.038e-03   1.368 0.171168    
+i(time_to_treat, treat, ref = -1)-12   5.900e-04  1.117e-03   0.528 0.597494    
+i(time_to_treat, treat, ref = -1)-11   2.098e-03  9.768e-04   2.148 0.031747 *  
+i(time_to_treat, treat, ref = -1)-10   3.134e-03  9.011e-04   3.478 0.000505 ***
+i(time_to_treat, treat, ref = -1)-9    1.568e-03  1.023e-03   1.533 0.125314    
+i(time_to_treat, treat, ref = -1)-8    1.850e-03  9.894e-04   1.870 0.061467 .  
+i(time_to_treat, treat, ref = -1)-7   -1.589e-03  1.381e-03  -1.150 0.249985    
+i(time_to_treat, treat, ref = -1)-6   -1.556e-03  1.379e-03  -1.129 0.259038    
+i(time_to_treat, treat, ref = -1)-5    1.535e-03  1.024e-03   1.499 0.133927    
+i(time_to_treat, treat, ref = -1)-4    1.177e-03  1.055e-03   1.116 0.264598    
+i(time_to_treat, treat, ref = -1)-3   -8.081e-04  1.276e-03  -0.634 0.526390    
+i(time_to_treat, treat, ref = -1)-2    1.989e-03  9.769e-04   2.036 0.041706 *  
+i(time_to_treat, treat, ref = -1)0     2.100e-03  9.769e-04   2.149 0.031615 *  
+i(time_to_treat, treat, ref = -1)1     7.527e-04  1.092e-03   0.689 0.490564    
+i(time_to_treat, treat, ref = -1)2    -2.292e-04  1.200e-03  -0.191 0.848529    
+i(time_to_treat, treat, ref = -1)3     1.647e-03  1.020e-03   1.615 0.106317    
+i(time_to_treat, treat, ref = -1)4     1.709e-03  1.010e-03   1.692 0.090708 .  
+i(time_to_treat, treat, ref = -1)5     1.122e-04  1.168e-03   0.096 0.923457    
+i(time_to_treat, treat, ref = -1)6    -1.543e-04  1.200e-03  -0.129 0.897644    
+i(time_to_treat, treat, ref = -1)7    -4.800e-04  1.235e-03  -0.389 0.697635    
+i(time_to_treat, treat, ref = -1)8    -2.381e-03  1.526e-03  -1.560 0.118870    
+i(time_to_treat, treat, ref = -1)9    -4.849e-04  1.233e-03  -0.393 0.694200    
+i(time_to_treat, treat, ref = -1)10    1.339e-03  1.033e-03   1.295 0.195192    
+i(time_to_treat, treat, ref = -1)11    1.206e-03  1.054e-03   1.145 0.252312    
+i(time_to_treat, treat, ref = -1)12    1.025e-03  1.069e-03   0.958 0.337922    
+i(time_to_treat, treat, ref = -1)13   -5.083e-04  1.238e-03  -0.411 0.681260    
+i(time_to_treat, treat, ref = -1)14   -4.650e-04  1.234e-03  -0.377 0.706195    
+i(time_to_treat, treat, ref = -1)15   -1.111e-03  1.324e-03  -0.839 0.401417    
+i(time_to_treat, treat, ref = -1)16   -4.409e-04  1.235e-03  -0.357 0.721095    
+i(time_to_treat, treat, ref = -1)17    6.759e-05  1.168e-03   0.058 0.953859    
+i(time_to_treat, treat, ref = -1)18   -1.129e-03  1.321e-03  -0.855 0.392634    
+i(time_to_treat, treat, ref = -1)19    1.261e-03  1.055e-03   1.195 0.231984    
+i(time_to_treat, treat, ref = -1)20   -1.143e-03  1.324e-03  -0.863 0.388193    
+i(time_to_treat, treat, ref = -1)21   -1.564e-03  1.378e-03  -1.135 0.256216    
+i(time_to_treat, treat, ref = -1)22   -1.964e-04  1.199e-03  -0.164 0.869938    
+i(time_to_treat, treat, ref = -1)23   -1.168e-03  1.321e-03  -0.884 0.376486    
+i(time_to_treat, treat, ref = -1)24   -1.146e-03  1.324e-03  -0.866 0.386509    
+i(time_to_treat, treat, ref = -1)25   -4.348e-04  1.235e-03  -0.352 0.724871    
+i(time_to_treat, treat, ref = -1)26   -1.183e-03  1.322e-03  -0.895 0.370835    
+i(time_to_treat, treat, ref = -1)27   -2.354e-04  1.198e-03  -0.197 0.844187    
+i(time_to_treat, treat, ref = -1)28   -4.853e-04  1.235e-03  -0.393 0.694311    
+i(time_to_treat, treat, ref = -1)29    3.748e-04  1.141e-03   0.328 0.742643    
+i(time_to_treat, treat, ref = -1)30   -1.187e-04  1.200e-03  -0.099 0.921202    
+i(time_to_treat, treat, ref = -1)31   -1.527e-03  1.377e-03  -1.109 0.267619    
+i(time_to_treat, treat, ref = -1)32   -1.951e-04  1.198e-03  -0.163 0.870549    
+i(time_to_treat, treat, ref = -1)33   -2.985e-03  1.628e-03  -1.834 0.066705 .  
+i(time_to_treat, treat, ref = -1)34   -1.742e-04  1.198e-03  -0.145 0.884405    
+i(time_to_treat, treat, ref = -1)35   -2.447e-03  1.525e-03  -1.604 0.108626    
+i(time_to_treat, treat, ref = -1)36   -1.138e-03  1.323e-03  -0.860 0.389794    
+i(time_to_treat, treat, ref = -1)37   -3.738e-03  1.760e-03  -2.124 0.033640 *  
+i(time_to_treat, treat, ref = -1)38   -1.522e-03  1.377e-03  -1.105 0.269214    
+i(time_to_treat, treat, ref = -1)39   -1.560e-03  1.378e-03  -1.132 0.257700    
+i(time_to_treat, treat, ref = -1)40   -4.512e-03  1.942e-03  -2.324 0.020146 *  
+i(time_to_treat, treat, ref = -1)41   -1.939e-03  1.444e-03  -1.343 0.179340    
+i(time_to_treat, treat, ref = -1)42    6.387e-04  1.113e-03   0.574 0.566104    
+i(time_to_treat, treat, ref = -1)43   -2.524e-04  1.199e-03  -0.211 0.833189    
+i(time_to_treat, treat, ref = -1)44   -3.717e-03  1.760e-03  -2.112 0.034683 *  
+i(time_to_treat, treat, ref = -1)45   -2.013e-03  1.444e-03  -1.394 0.163322    
+i(time_to_treat, treat, ref = -1)46   -1.548e-03  1.378e-03  -1.123 0.261289    
+i(time_to_treat, treat, ref = -1)47   -4.500e-03  1.942e-03  -2.318 0.020463 *  
+i(time_to_treat, treat, ref = -1)48   -3.021e-03  1.627e-03  -1.857 0.063354 .  
+i(time_to_treat, treat, ref = -1)49   -2.456e-03  1.525e-03  -1.611 0.107206    
+i(time_to_treat, treat, ref = -1)50   -2.992e-03  1.627e-03  -1.839 0.065850 .  
+i(time_to_treat, treat, ref = -1)51   -1.551e-03  1.378e-03  -1.125 0.260427    
+i(time_to_treat, treat, ref = -1)52   -1.521e-03  1.378e-03  -1.104 0.269518    
+i(time_to_treat, treat, ref = -1)53   -1.131e-03  1.322e-03  -0.855 0.392548    
+i(time_to_treat, treat, ref = -1)54    3.229e-04  1.138e-03   0.284 0.776555    
+i(time_to_treat, treat, ref = -1)55   -3.679e-03  1.760e-03  -2.091 0.036558 *  
+i(time_to_treat, treat, ref = -1)56   -1.285e-04  1.197e-03  -0.107 0.914504    
+i(time_to_treat, treat, ref = -1)57   -1.520e-03  1.377e-03  -1.103 0.269884    
+i(time_to_treat, treat, ref = -1)58   -1.501e-03  1.378e-03  -1.090 0.275860    
+i(time_to_treat, treat, ref = -1)59   -1.154e-03  1.322e-03  -0.873 0.382845    
+i(time_to_treat, treat, ref = -1)60   -1.142e-03  1.322e-03  -0.864 0.387597    
+i(time_to_treat, treat, ref = -1)61    3.144e-04  1.138e-03   0.276 0.782368    
+i(time_to_treat, treat, ref = -1)62   -2.438e-03  1.525e-03  -1.599 0.109917    
+i(time_to_treat, treat, ref = -1)63    2.846e-03  9.185e-04   3.099 0.001943 ** 
+i(time_to_treat, treat, ref = -1)64   -2.391e-04  1.199e-03  -0.199 0.841945    
+i(time_to_treat, treat, ref = -1)65    1.183e-03  1.051e-03   1.126 0.260190    
+ [ reached 'max' / getOption("max.print") -- omitted 19 rows ]
+
+Zero-inflation model coefficients (binomial with logit link):
+             Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  0.350077   2.187122   0.160    0.873    
+precinct11   0.979101   2.188734   0.447    0.655    
+precinct12   0.504504   2.170276   0.232    0.816    
+precinct5   -2.031515   3.253904  -0.624    0.532    
+precinct8    0.254955   2.172393   0.117    0.907    
+precinct9   -1.083973   2.418352  -0.448    0.654    
+week        -0.021651   0.004758  -4.551 5.35e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1 
+
+Theta = 4.5599 
+Number of iterations in BFGS optimization: 203 
+Log-likelihood: -8729 on 226 Df
+
+Call:
+zeroinfl(formula = n ~ did + num_house_SNAP + weighted_social_vulnerability + red_ratio | time + treat, 
+    data = dfw_count, dist = "negbin")
+
+Pearson residuals:
+    Min      1Q  Median      3Q     Max 
+-1.1893 -0.8727 -0.2344  0.5136  7.7161 
+
+Count model coefficients (negbin with log link):
+                                Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                   -0.2945386  0.2615909  -1.126    0.260    
+did                           -0.0007611  0.0001570  -4.848 1.25e-06 ***
+num_house_SNAP                 2.3758390  0.2201951  10.790  < 2e-16 ***
+weighted_social_vulnerability  0.0009557  0.0032243   0.296    0.767    
+red_ratio                     -1.4746514  0.2135795  -6.904 5.04e-12 ***
+Log(theta)                     1.1012858  0.0637177  17.284  < 2e-16 ***
+
+Zero-inflation model coefficients (binomial with logit link):
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -2.88926    0.30154  -9.582   <2e-16 ***
+time        -9.35631   54.13703  -0.173    0.863    
+treat       -0.04729    0.74541  -0.063    0.949    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1 
+
+Theta = 3.008 
+Number of iterations in BFGS optimization: 39 
+Log-likelihood: -9004 on 9 Df
+               num_house_SNAP weighted_social_vulnerability                     red_ratio 
+                            0                             0                             0 
